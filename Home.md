@@ -4,23 +4,23 @@
 
 ---
 
-## 🚀 What Does This Project Do?
+## What Does This Project Do?
 
-* 📥 **Read .FIT Files**: Parse FIT files seamlessly using `fitparse`.
-* 📊 **Extract Key Metrics**: Get stats like distance, heart rate, cadence, pace, power, elevation, and VO2 max.
-* 📈 **Generate Visual Reports**: Visualize workout sessions (splits, zones, effort curves, etc.)
-* 📚 **Powerful Data Tools**: Clean and transform workout data for deeper analysis.
-* 🧠 **Insight Engine (Coming Soon)**: Suggest training load, recovery, performance trends.
+* **Read .FIT Files**: Parse FIT files seamlessly using `fitparse`.
+* **Extract Key Metrics**: Get stats like distance, heart rate, cadence, pace, power, elevation, and VO2 max.
+* **Generate Visual Reports**: Visualize workout sessions (splits, zones, effort curves, etc.)
+* **Powerful Data Tools**: Clean and transform workout data for deeper analysis.
+* **Insight Engine (Coming Soon)**: Suggest training load, recovery, performance trends.
 
 ---
 
-## 🎯 Why the Name *The Eagle*?
+## Why the Name *The Eagle*?
 
 Eagles symbolize **vision**, **precision**, and **altitude** everything an endurance athlete or a data-driven fitness enthusiast aspires to achieve. This project helps you see your training from above and make informed decisions.
 
 ---
 
-## 📦 Tech Stack
+## Tech Stack
 
 * **Language**: Python 3
 * **Core Libraries**: `fitparse`, `pandas`, `matplotlib`, `numpy`
@@ -28,7 +28,7 @@ Eagles symbolize **vision**, **precision**, and **altitude** everything an endur
 
 ---
 
-## 🧭 Quick Start
+## Quick Start
 
 1. **Clone this repository**
 
@@ -53,7 +53,7 @@ Eagles symbolize **vision**, **precision**, and **altitude** everything an endur
 
 ---
 
-## 📌 Roadmap
+## Roadmap
 
 * [x] FIT file parsing
 * [x] Summary and lap stats
